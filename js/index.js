@@ -4,19 +4,26 @@ const htmlElement = document.documentElement;
         
         const themeBtnW = document.getElementById("themeBtnW");
         const themeBtnMobile = document.getElementById("themeBtnMobile");
+        const temaGuardado = localStorage.getItem('tema');
+        if (temaGuardado === 'light' || temaGuardado === 'dark') htmlElement.setAttribute('data-theme', temaGuardado);
+
+        function actualizarBotonesTema() {
+            const textoHtml = htmlElement.getAttribute('data-theme') === 'light'
+                ? '<i class="fa-solid fa-moon" style="margin-right: 5px;"></i> Modo Oscuro'
+                : '<i class="fa-solid fa-sun" style="margin-right: 5px;"></i> Modo Claro';
+            if (themeBtnW) themeBtnW.innerHTML = textoHtml;
+            if (themeBtnMobile) themeBtnMobile.innerHTML = textoHtml;
+        }
+
+        actualizarBotonesTema();
 
         function cambiarTema() {
             const temaActual = htmlElement.getAttribute('data-theme');
             const nuevoTema = temaActual === 'dark' ? 'light' : 'dark';
 
             htmlElement.setAttribute('data-theme', nuevoTema);
-
-            const textoHtml = nuevoTema === 'light' 
-                ? '<i class="fa-solid fa-moon" style="margin-right: 5px;"></i> Modo Oscuro' 
-                : '<i class="fa-solid fa-sun" style="margin-right: 5px;"></i> Modo Claro';
-
-            if (themeBtnW) themeBtnW.innerHTML = textoHtml;
-            if (themeBtnMobile) themeBtnMobile.innerHTML = textoHtml;
+            localStorage.setItem('tema', nuevoTema);
+            actualizarBotonesTema();
         }
 
         if (themeBtnW) themeBtnW.addEventListener('click', cambiarTema);

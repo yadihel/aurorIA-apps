@@ -5,6 +5,18 @@ import { HandLandmarker, FilesetResolver } from "https://cdn.jsdelivr.net/npm/@m
         const navLinks = document.getElementById("navLinks");
         const themeBtnW = document.getElementById("themeBtnW");
         const themeBtnMobile = document.getElementById("themeBtnMobile");
+        const temaGuardado = localStorage.getItem('tema');
+        if (temaGuardado === 'light' || temaGuardado === 'dark') htmlElement.setAttribute('data-theme', temaGuardado);
+
+        function actualizarBotonesTema() {
+            const textoHtml = htmlElement.getAttribute('data-theme') === 'light'
+                ? '<i class="fa-solid fa-moon" style="margin-right: 5px;"></i> Modo Oscuro'
+                : '<i class="fa-solid fa-sun" style="margin-right: 5px;"></i> Modo Claro';
+            if (themeBtnW) themeBtnW.innerHTML = textoHtml;
+            if (themeBtnMobile) themeBtnMobile.innerHTML = textoHtml;
+        }
+
+        actualizarBotonesTema();
 
         function ajustarResolucionCanvas() {
             const container = canvas.parentElement;
@@ -19,13 +31,8 @@ import { HandLandmarker, FilesetResolver } from "https://cdn.jsdelivr.net/npm/@m
             const nuevoTema = temaActual === 'dark' ? 'light' : 'dark';
 
             htmlElement.setAttribute('data-theme', nuevoTema);
-
-            const textoHtml = nuevoTema === 'light' 
-                ? '<i class="fa-solid fa-moon" style="margin-right: 5px;"></i> Modo Oscuro' 
-                : '<i class="fa-solid fa-sun" style="margin-right: 5px;"></i> Modo Claro';
-
-            if (themeBtnW) themeBtnW.innerHTML = textoHtml;
-            if (themeBtnMobile) themeBtnMobile.innerHTML = textoHtml;
+            localStorage.setItem('tema', nuevoTema);
+            actualizarBotonesTema();
         }
 
         if (themeBtnW) themeBtnW.addEventListener('click', cambiarTema);
