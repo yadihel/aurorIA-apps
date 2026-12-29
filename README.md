@@ -17,7 +17,7 @@
     <strong>🚀 Explorar AurorIA</strong>
   </a>
   ·
-  <a href="https://github.com/cherylcann/aurorIA-apps">
+  <a href="https://github.com/yadihel/aurorIA-apps">
     Código fuente
   </a>
 </p>
@@ -69,7 +69,7 @@ No necesitas instalar dependencias mediante npm para ejecutar la versión actual
 **1. Clona el repositorio:**
 
 ```bash
-git clone https://github.com/cherylcann/aurorIA-apps.git
+git clone https://github.com/yadihel/aurorIA-apps.git
 ```
 
 **2. Accede al directorio:**
@@ -122,7 +122,7 @@ El objetivo es experimentar con tecnologías de visión por computadora y desarr
 
 Desarrollador interesado en programación, desarrollo de software e inteligencia artificial.
 
-- GitHub: [@cherylcann](https://github.com/cherylcann)
+- GitHub: [@yadihel](https://github.com/yadihel)
 - Web: [yadihel.com](https://yadihel.com/)
 - Proyecto: [playauroria.yadihel.com](https://playauroria.yadihel.com/)
 
