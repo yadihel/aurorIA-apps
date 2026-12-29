@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://playauroria.netlify.app/">
+  <a href="https://playauroria.yadihel.com/">
     <strong>🚀 Explorar AurorIA</strong>
   </a>
   ·
@@ -123,8 +123,8 @@ El objetivo es experimentar con tecnologías de visión por computadora y desarr
 Desarrollador interesado en programación, desarrollo de software e inteligencia artificial.
 
 - GitHub: [@cherylcann](https://github.com/cherylcann)
-- Web: [cherylcann.fly.dev](https://cherylcann.fly.dev/)
-- Proyecto: [playauroria.netlify.app](https://playauroria.netlify.app/)
+- Web: [yadihel.com](https://yadihel.com/)
+- Proyecto: [playauroria.yadihel.com](https://playauroria.yadihel.com/)
 
 ---
 

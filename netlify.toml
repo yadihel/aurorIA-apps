@@ -1,0 +1,5 @@
+[[redirects]]
+  from = "https://playauroria.netlify.app/*"
+  to = "https://playauroria.yadihel.com/:splat"
+  status = 301
+  force = true
